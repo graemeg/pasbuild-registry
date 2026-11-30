@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>bui-platform-cocoa</name>
+  <version>0.1.0</version>
+  <author>Graeme Geldenhuys</author>
+  <license>Apache-2.0 WITH Swift-exception</license>
+
+  <origin>
+    <url>https://github.com/graemeg/BlaiseUI/releases/download/v0.1.0/bui-platform-cocoa-0.1.0-src.zip</url>
+    <sha256>41ee4bd2f7481fdae2268ee511f99d5c8c3c694bce62ea05ffd81ab30e9f776a</sha256>
+    <size>27030</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.16.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>bui-core</name>
+      <version>0.1.0</version>
+    </dependency>
+    <dependency>
+      <name>bui-platform</name>
+      <version>0.1.0</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-11-30T16:07:56Z</publishedAt>
+</release>
