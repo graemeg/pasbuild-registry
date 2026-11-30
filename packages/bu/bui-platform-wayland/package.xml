@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package>
+  <name>bui-platform-wayland</name>
+  <author>Graeme Geldenhuys</author>
+  <license>Apache-2.0 WITH Swift-exception</license>
+
+  <versions>
+    <version>0.1.0</version>
+  </versions>
+</package>
