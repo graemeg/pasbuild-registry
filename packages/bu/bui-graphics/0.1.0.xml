@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>bui-graphics</name>
+  <version>0.1.0</version>
+  <author>Graeme Geldenhuys</author>
+  <license>Apache-2.0 WITH Swift-exception</license>
+
+  <origin>
+    <url>https://github.com/graemeg/BlaiseUI/releases/download/v0.1.0/bui-graphics-0.1.0-src.zip</url>
+    <sha256>2432fab789e610dc86f0e88278f35e86fb31aaab4987dfc427561a3397cda98a</sha256>
+    <size>198143</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.16.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>bui-core</name>
+      <version>0.1.0</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-11-30T16:08:35Z</publishedAt>
+</release>
