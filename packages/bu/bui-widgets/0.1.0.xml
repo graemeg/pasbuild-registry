@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>bui-widgets</name>
+  <version>0.1.0</version>
+  <author>Graeme Geldenhuys</author>
+  <license>Apache-2.0 WITH Swift-exception</license>
+
+  <origin>
+    <url>https://github.com/graemeg/BlaiseUI/releases/download/v0.1.0/bui-widgets-0.1.0-src.zip</url>
+    <sha256>c2e52c1996e5d654d66fcb6448807f14cde96b7f3d9674bd2204cab988bda115</sha256>
+    <size>579629</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.16.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>bui-toolkit</name>
+      <version>0.1.0</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-11-30T16:09:22Z</publishedAt>
+</release>
