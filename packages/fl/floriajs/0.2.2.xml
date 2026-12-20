@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>floriajs</name>
+  <version>0.2.2</version>
+  <author>Dio Affriza</author>
+  <license>MPL-2.0</license>
+
+  <origin>
+    <url>https://github.com/kiranaproject/floriajs/releases/download/v0.2.2/floriajs-0.2.2-src.zip</url>
+    <sha256>3afca21e959dce703f0db79253809127773a3d90263a7a3c995fa58772a5a648</sha256>
+    <size>474957</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.16.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies/>
+
+  <publishedAt>2026-12-20T08:25:31Z</publishedAt>
+</release>

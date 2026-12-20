@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>floria-toolkit</name>
+  <version>0.4.1</version>
+  <author>Dio Affriza</author>
+  <license>MPL 2.0</license>
+
+  <origin>
+    <url>https://github.com/kiranaproject/florialib/releases/download/v0.4.1/floria-toolkit-0.4.1-src.zip</url>
+    <sha256>7a8e6e1f090b1ca4c00fedfd5236a08ffd1b063306716bb4846142b9394bb1f7</sha256>
+    <size>426891</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.16.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>floria-core</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-path</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-image</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-dom</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-text</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-canvas</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-svg</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-gpu</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-x11</name>
+      <version>0.4.1</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-12-20T08:25:43Z</publishedAt>
+</release>
