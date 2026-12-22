@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>bui-platform-default</name>
+  <version>0.2.0</version>
+  <author>Graeme Geldenhuys</author>
+  <license>Apache-2.0 WITH Swift-exception</license>
+
+  <origin>
+    <url>https://github.com/graemeg/BlaiseUI/releases/download/v0.2.0/bui-platform-default-0.2.0-src.zip</url>
+    <sha256>6c9fbd2e68a0d977b0f9bb796d2be17093a185e66f16fa5b7366112610e5b6bd</sha256>
+    <size>8389</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.17.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>bui-platform</name>
+      <version>0.2.0</version>
+    </dependency>
+    <dependency>
+      <name>bui-platform-cocoa</name>
+      <version>0.2.0</version>
+    </dependency>
+    <dependency>
+      <name>bui-platform-wayland</name>
+      <version>0.2.0</version>
+    </dependency>
+    <dependency>
+      <name>bui-platform-x11</name>
+      <version>0.2.0</version>
+    </dependency>
+    <dependency>
+      <name>bui-platform-win32</name>
+      <version>0.2.0</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-12-22T18:24:04Z</publishedAt>
+</release>
