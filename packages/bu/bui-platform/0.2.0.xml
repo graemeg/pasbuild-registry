@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>bui-platform</name>
+  <version>0.2.0</version>
+  <author>Graeme Geldenhuys</author>
+  <license>Apache-2.0 WITH Swift-exception</license>
+
+  <origin>
+    <url>https://github.com/graemeg/BlaiseUI/releases/download/v0.2.0/bui-platform-0.2.0-src.zip</url>
+    <sha256>99b93e4dee527bcbbfbf47824c573e7a524bf3b0281a0ca6c9209708fad9f7c0</sha256>
+    <size>51209</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.17.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>bui-core</name>
+      <version>0.2.0</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-12-22T18:23:29Z</publishedAt>
+</release>
