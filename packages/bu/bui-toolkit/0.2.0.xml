@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>bui-toolkit</name>
+  <version>0.2.0</version>
+  <author>Graeme Geldenhuys</author>
+  <license>Apache-2.0 WITH Swift-exception</license>
+
+  <origin>
+    <url>https://github.com/graemeg/BlaiseUI/releases/download/v0.2.0/bui-toolkit-0.2.0-src.zip</url>
+    <sha256>bec0ac7b7d94b653da7cd955b653514ed3d928c173274205a1db8de0d11068ad</sha256>
+    <size>72017</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.17.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>bui-core</name>
+      <version>0.2.0</version>
+    </dependency>
+    <dependency>
+      <name>bui-graphics</name>
+      <version>0.2.0</version>
+    </dependency>
+    <dependency>
+      <name>bui-graphics-gpu</name>
+      <version>0.2.0</version>
+    </dependency>
+    <dependency>
+      <name>bui-text</name>
+      <version>0.2.0</version>
+    </dependency>
+    <dependency>
+      <name>bui-platform</name>
+      <version>0.2.0</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-12-22T18:24:42Z</publishedAt>
+</release>
