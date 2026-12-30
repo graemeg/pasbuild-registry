@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>bui-platform-win32</name>
+  <version>0.2.1</version>
+  <author>Graeme Geldenhuys</author>
+  <license>Apache-2.0 WITH Swift-exception</license>
+
+  <origin>
+    <url>https://github.com/graemeg/BlaiseUI/releases/download/v0.2.1/bui-platform-win32-0.2.1-src.zip</url>
+    <sha256>f398ff808a84ab737ba7a62642d937172405efe442db999644494e0a8bdf6114</sha256>
+    <size>16873</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.17.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>bui-core</name>
+      <version>0.2.1</version>
+    </dependency>
+    <dependency>
+      <name>bui-platform</name>
+      <version>0.2.1</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-12-30T23:26:08Z</publishedAt>
+</release>
