@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>bui-text</name>
+  <version>0.2.1</version>
+  <author>Graeme Geldenhuys</author>
+  <license>Apache-2.0 WITH Swift-exception</license>
+
+  <origin>
+    <url>https://github.com/graemeg/BlaiseUI/releases/download/v0.2.1/bui-text-0.2.1-src.zip</url>
+    <sha256>09613bf22d7fa9b9396b669ccaffa73df03d6402b1b0b989129e49fffb9eca32</sha256>
+    <size>2193706</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.17.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>bui-core</name>
+      <version>0.2.1</version>
+    </dependency>
+    <dependency>
+      <name>bui-graphics</name>
+      <version>0.2.1</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-12-30T23:26:41Z</publishedAt>
+</release>
