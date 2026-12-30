@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>bui-toolkit-cocoa</name>
+  <version>0.2.1</version>
+  <author>Graeme Geldenhuys</author>
+  <license>Apache-2.0 WITH Swift-exception</license>
+
+  <origin>
+    <url>https://github.com/graemeg/BlaiseUI/releases/download/v0.2.1/bui-toolkit-cocoa-0.2.1-src.zip</url>
+    <sha256>810bde049bab24bc2ca8f1f95ed3f0eb7c37cfafb5635957b8c7abcdf4d68260</sha256>
+    <size>15864</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.17.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>bui-toolkit</name>
+      <version>0.2.1</version>
+    </dependency>
+    <dependency>
+      <name>bui-platform-cocoa</name>
+      <version>0.2.1</version>
+    </dependency>
+    <dependency>
+      <name>bui-graphics-gpu</name>
+      <version>0.2.1</version>
+    </dependency>
+    <dependency>
+      <name>bui-graphics-metal</name>
+      <version>0.2.1</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-12-30T23:26:54Z</publishedAt>
+</release>
