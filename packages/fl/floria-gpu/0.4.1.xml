@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>floria-gpu</name>
+  <version>0.4.1</version>
+  <author>Dio Affriza</author>
+  <license>MPL 2.0</license>
+
+  <origin>
+    <url>https://github.com/kiranaproject/florialib/releases/download/v0.4.1/floria-gpu-0.4.1-src.zip</url>
+    <sha256>3565d92db256753102b4ac4395fce9bbb7a46724c4de4fcc55415d4bc58fb410</sha256>
+    <size>66312</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.16.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>floria-core</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-path</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-image</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-text</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-canvas</name>
+      <version>0.4.1</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-12-20T08:25:41Z</publishedAt>
+</release>

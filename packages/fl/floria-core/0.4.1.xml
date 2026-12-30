@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>floria-core</name>
+  <version>0.4.1</version>
+  <author>Dio Affriza</author>
+  <license>MPL 2.0</license>
+
+  <origin>
+    <url>https://github.com/kiranaproject/florialib/releases/download/v0.4.1/floria-core-0.4.1-src.zip</url>
+    <sha256>ee97f4a98c42b15d4de9010429b7a3e0f65fb444e4aa4fe9a92522df482ae82a</sha256>
+    <size>64547</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.16.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies/>
+
+  <publishedAt>2026-12-20T08:25:32Z</publishedAt>
+</release>

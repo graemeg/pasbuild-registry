@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>floria-canvas</name>
+  <version>0.4.1</version>
+  <author>Dio Affriza</author>
+  <license>MPL 2.0</license>
+
+  <origin>
+    <url>https://github.com/kiranaproject/florialib/releases/download/v0.4.1/floria-canvas-0.4.1-src.zip</url>
+    <sha256>9d49338b129f43b80477885ae1d086d68782df1bb3cfb42d92b219826a638c7a</sha256>
+    <size>101798</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.16.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>floria-core</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-path</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-image</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-text</name>
+      <version>0.4.1</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-12-20T08:25:39Z</publishedAt>
+</release>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>floria-svg</name>
+  <version>0.4.1</version>
+  <author>Dio Affriza</author>
+  <license>MPL 2.0</license>
+
+  <origin>
+    <url>https://github.com/kiranaproject/florialib/releases/download/v0.4.1/floria-svg-0.4.1-src.zip</url>
+    <sha256>838cc8675d6f978d2c8fa51f5b3c1fab8c355ff9a6c5bdc3c1dedf5cd1108801</sha256>
+    <size>48040</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.16.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>floria-core</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-path</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-image</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-dom</name>
+      <version>0.4.1</version>
+    </dependency>
+    <dependency>
+      <name>floria-canvas</name>
+      <version>0.4.1</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-12-20T08:25:40Z</publishedAt>
+</release>

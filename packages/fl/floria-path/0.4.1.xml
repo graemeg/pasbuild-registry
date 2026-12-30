@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>floria-path</name>
+  <version>0.4.1</version>
+  <author>Dio Affriza</author>
+  <license>MPL 2.0</license>
+
+  <origin>
+    <url>https://github.com/kiranaproject/florialib/releases/download/v0.4.1/floria-path-0.4.1-src.zip</url>
+    <sha256>46aaa130a0b4af31ff791252e0e736b4fe1f507af93d30201875cae5d7c08944</sha256>
+    <size>49534</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.16.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>floria-core</name>
+      <version>0.4.1</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-12-20T08:25:33Z</publishedAt>
+</release>

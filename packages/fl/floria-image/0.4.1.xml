@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>floria-image</name>
+  <version>0.4.1</version>
+  <author>Dio Affriza</author>
+  <license>MPL 2.0</license>
+
+  <origin>
+    <url>https://github.com/kiranaproject/florialib/releases/download/v0.4.1/floria-image-0.4.1-src.zip</url>
+    <sha256>499d4099a1b5fb43eed6f480b859daa982b4a64bc8a094b9b5b16cc6286d2f8a</sha256>
+    <size>103499</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.16.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>floria-core</name>
+      <version>0.4.1</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-12-20T08:25:35Z</publishedAt>
+</release>

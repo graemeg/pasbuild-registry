@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package>
+  <name>floriajs</name>
+  <author>Dio Affriza</author>
+  <license>MPL-2.0</license>
+
+  <versions>
+    <version>0.2.2</version>
+  </versions>
+</package>

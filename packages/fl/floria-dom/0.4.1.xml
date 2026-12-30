@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>floria-dom</name>
+  <version>0.4.1</version>
+  <author>Dio Affriza</author>
+  <license>MPL 2.0</license>
+
+  <origin>
+    <url>https://github.com/kiranaproject/florialib/releases/download/v0.4.1/floria-dom-0.4.1-src.zip</url>
+    <sha256>d500e99b26e7f53d3ed154b4ac5ba0f463f72c4fd4ee21c36aa396100aae9865</sha256>
+    <size>103874</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.16.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies/>
+
+  <publishedAt>2026-12-20T08:25:36Z</publishedAt>
+</release>
