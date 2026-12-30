@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release>
+  <name>bui-graphics-metal</name>
+  <version>0.2.1</version>
+  <author>Graeme Geldenhuys</author>
+  <license>Apache-2.0 WITH Swift-exception</license>
+
+  <origin>
+    <url>https://github.com/graemeg/BlaiseUI/releases/download/v0.2.1/bui-graphics-metal-0.2.1-src.zip</url>
+    <sha256>1e859ab57773ecea14c2af7e4ffa9110a6bc3207af9cdabee056555134a72a35</sha256>
+    <size>16466</size>
+  </origin>
+
+  <compilers>
+    <compiler>
+      <name>blaise</name>
+      <minimumVersion>0.17.0</minimumVersion>
+    </compiler>
+  </compilers>
+
+  <dependencies>
+    <dependency>
+      <name>bui-core</name>
+      <version>0.2.1</version>
+    </dependency>
+    <dependency>
+      <name>bui-graphics</name>
+      <version>0.2.1</version>
+    </dependency>
+    <dependency>
+      <name>bui-graphics-gpu</name>
+      <version>0.2.1</version>
+    </dependency>
+    <dependency>
+      <name>bui-platform</name>
+      <version>0.2.1</version>
+    </dependency>
+    <dependency>
+      <name>bui-platform-cocoa</name>
+      <version>0.2.1</version>
+    </dependency>
+  </dependencies>
+
+  <publishedAt>2026-12-30T23:26:34Z</publishedAt>
+</release>
